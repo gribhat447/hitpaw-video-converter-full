@@ -63,3 +63,4 @@ Set your default output folder and enable hardware acceleration on day one, befo
 Hitpaw Video Converter Full is a product of Hitpaw, and its interface and behavior can change between versions. Windows is a trademark of Microsoft. This page is an editorial write-up and is not affiliated with or endorsed by Hitpaw.
 
 <!-- m:9086d9690d -->
+
